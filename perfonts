@@ -1,0 +1,34 @@
+@font-face {
+font-family: 'Verdana';
+src: url('fonts/Verdana.ttf') format('ttf'),
+url('https://github.com/mm47/personal/blob/main/Verdana.ttf') format('ttf');
+font-weight: normal;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'Verdana';
+src: url('fonts/VerdanaBd.ttf') format('ttf'),
+url('https://github.com/mm47/personal/blob/main/VerdanaBd.ttf') format('ttf');
+font-weight: bold;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'Verdana';
+src: url('fonts/VerdanaIt.ttf') format('ttf'),
+url('https://github.com/mm47/personal/blob/main/VerdanaIt.ttf') format('ttf');
+font-weight: normal;
+font-style: italic;
+}
+
+@font-face {
+font-family: 'Verdana';
+src: local('fonts/VerdanaBdIt.ttf') format('ttf'),
+url('/fonts/VerdanaBdIt.ttf') format('ttf'),
+url('https://github.com/mm47/personal/blob/main/VerdanaBdIt.ttf') format('ttf');
+font-weight: bold;
+font-style: italic;
+}
+
+
